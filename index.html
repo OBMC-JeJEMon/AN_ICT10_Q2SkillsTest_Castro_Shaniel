@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.J Montclair High School</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+   
+</head>
+<style>
+    body{
+        background-color: #ffffff;
+        color: #0d3b66;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    h1{
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;
+    font-size: 48px;
+    background: linear-gradient(135deg, #b0c7e9, #375d9f);
+    padding: 25px;
+    border-radius: 15px;
+    width: fit-content;
+    margin: 0 auto 20px;
+
+    } 
+    
+    #clubInfoDisplay{
+    background-color: #0d3b66;
+    color: white;
+    width: 60%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+    display: none;
+   }
+   
+    #displayTitle{
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+   }
+
+    #displayContent{
+    text-align: left;
+    line-height: 1.8;
+    font-size: 16px;
+   }
+
+   #clubavailable{
+    padding: 10px 15px;
+    font-size: 16px;
+    width: 280px;
+    border-radius: 8px;
+   }
+
+   button{
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    transition: 0.3s;
+   }
+
+   button:hover{
+    background: #b1caf1;
+   }
+
+
+</style>
+<body>
+    <div class="main">
+        <h1>S.J. Montclair High School Clubs!</h1>
+
+        <label class="selection-label">Select a Club:</label>
+        <select id="clubavailable" class="dropdown">
+            <option value="club1">The Math-inik Club</option>
+            <option value="club2">The Nose Bleed Club</option>
+            <option value="club3">Samahan ng Wika at Panitikan Club</option>
+            <option value="club4">The Chismis ng Kasaysayan Club</option>
+            <option value="club5"> Diskarte at Sipag Club</option>
+            <option value="club6">The CTRL+Save Club</option>
+        </select>
+
+    <button type="button" py-click="display">Show Club Information</button>
+    </div>
+
+    <div id="clubInfoDisplay">
+        <div id="displayTitle" class="infotitle"></div>
+        <div id="displayContent" class="infocontent"></div>
+    </div>
+<script type="py" src="main.py"></script>
+
+</body>
+</html>
